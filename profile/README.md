@@ -5,10 +5,6 @@
 AgentOpsSec is a local-first suite for developers using tool-capable AI agents,
 MCP servers, and CLI coding assistants.
 
-This workspace folder is a development convenience. Each tool ships from its
-own GitHub repository and its own npm package; users do not clone this folder
-to consume the tools.
-
 ## Repos
 
 | npm package | Bin | Repo |
