@@ -5,6 +5,8 @@
 AgentOpsSec is a local-first suite for developers using tool-capable AI agents,
 MCP servers, and CLI coding assistants.
 
+<img width="1200" height="630" alt="agentopssec-social-share-1200x630" src="https://github.com/user-attachments/assets/61319e51-bf89-4bc4-a59b-baefabf53ed3" />
+
 ## Repos
 
 | npm package | Bin | Repo |
