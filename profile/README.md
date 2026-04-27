@@ -69,7 +69,6 @@ agent-flight update --yes
 - `mcp-radar/` — score MCP servers from local registry profiles and Doctor scans.
 - `agent-sandbox/` — run agents in a temporary local workspace and apply reviewed changes.
 - `agent-cost-lens/` — track agent cost records, budgets, and usage summaries.
-- `website/` — static AgentOpsSec launch site, direct-route pages, and assets.
 
 ## Local development
 
@@ -114,7 +113,6 @@ cd mcp-radar && npm run check
 cd agent-sandbox && npm run check
 cd agent-cost-lens && npm run check
 cd stack && npm run check    # also runs the cross-tool contract test
-cd website && npm run check
 ```
 
 ## Integration contract
